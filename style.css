@@ -60,7 +60,7 @@ h2 {
 .topic{
 	text-align: center;
 	font-size: 30px;
-
+	justify-items: center;
 }
 
 .goods {
@@ -84,6 +84,11 @@ h2 {
 	text-align: center;
 	font-size: 30px;
 	padding: 20px;
+}
+
+.youtube {
+	max-width:70%;
+	padding:10px;
 }
 
 .zoom {
